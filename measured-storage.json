@@ -1,0 +1,54 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "measurements": [
+    {
+      "cells": 4,
+      "pattern": "mostly inherited",
+      "distinct_trees": 2,
+      "andplus_db": 24576,
+      "per_cell_json_db": 16384,
+      "shared_rules_typed_db": 24576,
+      "flat_json": 1053,
+      "flat_json_gzip": 186,
+      "dictionary_gzip": 188,
+      "typed_gzip": 161,
+      "andplus_db_gzip": 1037,
+      "andplus_nodes": 19,
+      "sqlite_page_size": 4096,
+      "state_sha256": "d3600a73c3c5b4e3a4d988a904a12d687260bf634888a6041b94340b7e576bb4"
+    },
+    {
+      "cells": 1093,
+      "pattern": "mostly inherited",
+      "distinct_trees": 2,
+      "andplus_db": 122880,
+      "per_cell_json_db": 393216,
+      "shared_rules_typed_db": 126976,
+      "flat_json": 308241,
+      "flat_json_gzip": 5039,
+      "dictionary_gzip": 3446,
+      "typed_gzip": 3524,
+      "andplus_db_gzip": 23724,
+      "andplus_nodes": 19,
+      "sqlite_page_size": 4096,
+      "state_sha256": "cdf1f456d79915241be809215057c7515222d1dfae243844021c211a0fe512b6"
+    },
+    {
+      "cells": 1093,
+      "pattern": "unique energy",
+      "distinct_trees": 1093,
+      "andplus_db": 385024,
+      "per_cell_json_db": 393216,
+      "shared_rules_typed_db": 126976,
+      "flat_json": 311520,
+      "flat_json_gzip": 6839,
+      "dictionary_gzip": 9080,
+      "typed_gzip": 5575,
+      "andplus_db_gzip": 75589,
+      "andplus_nodes": 3295,
+      "sqlite_page_size": 4096,
+      "state_sha256": "366e7348a1fe01fc65beb048b8a01a0bc283e45785d5af0bac1fb81157979244"
+    }
+  ]
+}
